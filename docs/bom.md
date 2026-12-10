@@ -2,15 +2,15 @@
 
 ## Status
 
-Preliminary list. Validate the electrical schematic, minimum supply voltage, power consumption and available space before ordering. Purchase links are examples, not endorsements. Search links are provided for generic items; availability, prices and compatibility must be checked before purchase. Table format inspired by the [JetBot BOM](https://jetbot.org/master/bill_of_materials.html).
+Preliminary list. Validate the electrical schematic, minimum supply voltage, power consumption and available space before ordering. Purchase links are examples, not endorsements. Direct product listings for the controller, RTC and MOSFET were identified on 2026-12-10. Remaining search links have not been individually verified. Availability, prices and compatibility must be checked before purchase. The RTC breakout supply voltage range must be validated separately from the RTC chip.  Table format inspired by the [JetBot BOM](https://jetbot.org/master/bill_of_materials.html).
 
 ## Electronic components
 
 | Component | Quantity | Purpose | Notes | Purchase links |
 | --- | ---: | --- | --- | --- |
-| ATtiny85V-10PU | 3 | Low-power controller | Candidate | [Mouser search](https://www.mouser.be/c/?q=ATtiny85V-10PU) |
-| RV-3028-C7 breakout | 1 | Real-time clock | Candidate | [Pimoroni](https://shop.pimoroni.com/en-eu/products/rv3028-real-time-clock-rtc-breakout), [PiLover](https://www.pilover.com/en/shop/rv3028-real-time-clock-rtc-breakout/) |
-| AO3400A and SOT-23 adapter | 3 | LED switching | Candidate; verify at minimum gate voltage | [Mouser search](https://www.mouser.be/c/?q=AO3400A%20SOT-23) |
+| ATtiny85V-10PU | 3 | Low-power controller | Candidate | [Mouser](https://eu.mouser.com/en/ProductDetail/Microchip-Technology/ATTINY85V-10PU?qs=8jWQYweyg6PVwwefMyMCGw%3D%3D), [DigiKey](https://www.digikey.be/fr/products/detail/microchip-technology/ATTINY85V-10PU/735471) |
+| RV-3028-C7 breakout | 1 | Real-time clock | Candidate | [Pimoroni](https://shop.pimoroni.com/products/rv3028-real-time-clock-rtc-breakout), [PiLover](https://www.pilover.com/en/shop/rv3028-real-time-clock-rtc-breakout/) |
+| AO3400A and SOT-23 adapter | 3 | LED switching | Candidate; verify at minimum gate voltage | [DigiKey (MOSFET only)](https://www.digikey.de/en/products/detail/alpha-omega-semiconductor-inc/AO3400A/1855772); adapter TBD |
 | CR2032 cell | 2 | Controller supply | To order after validation | [Mouser search](https://www.mouser.be/c/?q=CR2032) |
 | CR2032 holder | 2 | Cell mounting | Candidate | [Mouser search](https://www.mouser.be/c/?q=CR2032%20holder) |
 | AAA cells | 2 | LED supply | Existing supply; replacement if needed | [Mouser search](https://www.mouser.be/c/?q=AAA%20alkaline%20battery) |

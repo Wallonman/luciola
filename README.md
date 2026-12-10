@@ -46,4 +46,5 @@ Initial design. Hardware and firmware are not yet validated.
 
 - [Functional specifications](docs/specifications.md)
 - [Roadmap](docs/roadmap.md)
-- [Candidate components](hardware/components.md)
+- [Bill of materials and tools](docs/bom.md)
+- [Hardware component selection criteria](hardware/components.md)

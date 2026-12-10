@@ -16,7 +16,9 @@ Luciola is a DIY, battery-powered astronomical lighting controller for a plant t
 
 The project starts with a commercially available [Bonsai Terrarium by vdvelde.com](https://www.vdvelde.com/fr/terrarium-bonsai/) (product 70064, 30 cm diameter, 32 cm height). Its cork lid contains five decorative LEDs powered by two AAA batteries and controlled by a manual switch.
 
-The goal is to automate the existing lighting while preserving the original appearance of the terrarium.
+The existing LED lighting is primarily decorative. Luciola automates the evening lighting so that you can enjoy the illuminated terrarium after sunset, while preserving its original appearance.
+
+The LEDs are not a substitute for daylight. During the day, keep the terrarium in a well-lit location with indirect natural light, following the manufacturer's care recommendations.
 
 For plant care and assembly instructions, see the supplier's [Care Tips](https://www.vdvelde.com/en/care-tips/).
 

@@ -2,10 +2,46 @@
 
 *The little light that follows the sun.*
 
-Luciola is a battery-powered astronomical lighting controller for a plant terrarium. It switches existing decorative LEDs on 30 minutes after sunset and off at 22:30 local time.
+Luciola is a DIY, battery-powered astronomical lighting controller for a plant terrarium.
 
-The project aims for a compact, low-power, offline design integrated into a cork lid.
+<p align="center">
+  <a href="https://www.vdvelde.com/fr/terrarium-bonsai/">
+    <img src="https://www.vdvelde.com/wp-content/uploads/2026/10/70064-600x600.jpg" alt="Original Bonsai Terrarium with illuminated cork lid" width="360">
+  </a>
+  <br>
+  <em>Original Bonsai Terrarium — product photo by vdvelde.com.</em>
+</p>
 
-Status: initial design; hardware and firmware are not yet validated.
+## Starting point
 
-See [specifications](docs/specifications.md) and [roadmap](docs/roadmap.md).
+The project starts with a commercially available [Bonsai Terrarium by vdvelde.com](https://www.vdvelde.com/fr/terrarium-bonsai/) (product 70064, 30 cm diameter, 32 cm height). Its cork lid contains five decorative LEDs powered by two AAA batteries and controlled by a manual switch.
+
+The goal is to automate the existing lighting while preserving the original appearance of the terrarium.
+
+For plant care and assembly instructions, see the supplier's [Care Tips](https://www.vdvelde.com/en/care-tips/).
+
+Luciola is an independent DIY project, not affiliated with the terrarium supplier. The linked product image belongs to its respective rights holder.
+
+## Intended behavior
+
+- Switch on 30 minutes after local sunset.
+- Switch off at 22:30 local time.
+- Adjust automatically to seasonal changes and daylight saving time.
+- Retain manual control.
+- Operate offline, without Wi-Fi or cloud services.
+
+## Design goals
+
+- Compact, low-power electronics integrated into the cork lid.
+- Reuse the existing LEDs and AAA batteries.
+- Separate battery supply for the controller and real-time clock.
+- Protect the electronics from condensation.
+- Keep the design simple (KISS).
+
+## Project status
+
+Initial design. Hardware and firmware are not yet validated.
+
+- [Functional specifications](docs/specifications.md)
+- [Roadmap](docs/roadmap.md)
+- [Candidate components](hardware/components.md)

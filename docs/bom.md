@@ -2,54 +2,54 @@
 
 ## Status
 
-Preliminary list. Validate the electrical schematic, minimum supply voltage, power consumption and available space before ordering. Prices and suppliers are not verified.
+Preliminary list. Validate the electrical schematic, minimum supply voltage, power consumption and available space before ordering. Purchase links are examples, not endorsements. Search links are provided for generic items; availability, prices and compatibility must be checked before purchase. Table format inspired by the [JetBot BOM](https://jetbot.org/master/bill_of_materials.html).
 
 ## Electronic components
 
-| Component | Quantity | Purpose | Status |
-| --- | ---: | --- | --- |
-| ATtiny85V-10PU | 3 | Low-power controller | Candidate |
-| RV-3028-C7 breakout | 1 | Real-time clock | Candidate |
-| AO3400A and SOT-23 adapter | 3 | LED switching | Candidate; verify at minimum gate voltage |
-| CR2032 cell | 2 | Controller supply | To order after validation |
-| CR2032 holder | 2 | Cell mounting | Candidate |
-| AAA cells | 2 | LED supply | Existing supply; replacement if needed |
-| Five-LED board | 1 | Decorative lighting | Existing; reuse |
-| Miniature push button | 2 | Manual control | Candidate |
-| Resistors: 1 kΩ, 10 kΩ, 100 kΩ | 5 each | Bias and control | Values TBD |
-| 100 nF capacitors | 5 | Decoupling | Candidate |
-| DIP-8 socket | 2 | Controller mounting | Candidate |
+| Component | Quantity | Purpose | Notes | Purchase links |
+| --- | ---: | --- | --- | --- |
+| ATtiny85V-10PU | 3 | Low-power controller | Candidate | [Mouser search](https://www.mouser.be/c/?q=ATtiny85V-10PU) |
+| RV-3028-C7 breakout | 1 | Real-time clock | Candidate | [Pimoroni](https://shop.pimoroni.com/en-eu/products/rv3028-real-time-clock-rtc-breakout), [PiLover](https://www.pilover.com/en/shop/rv3028-real-time-clock-rtc-breakout/) |
+| AO3400A and SOT-23 adapter | 3 | LED switching | Candidate; verify at minimum gate voltage | [Mouser search](https://www.mouser.be/c/?q=AO3400A%20SOT-23) |
+| CR2032 cell | 2 | Controller supply | To order after validation | [Mouser search](https://www.mouser.be/c/?q=CR2032) |
+| CR2032 holder | 2 | Cell mounting | Candidate | [Mouser search](https://www.mouser.be/c/?q=CR2032%20holder) |
+| AAA cells | 2 | LED supply | Existing supply; replacement if needed | [Mouser search](https://www.mouser.be/c/?q=AAA%20alkaline%20battery) |
+| Five-LED board | 1 | Decorative lighting | Existing; reuse | [Original terrarium](https://www.vdvelde.com/fr/terrarium-bonsai/) |
+| Miniature push button | 2 | Manual control | Candidate | [Mouser search](https://www.mouser.be/c/?q=miniature%20push%20button) |
+| Resistors: 1 kΩ, 10 kΩ, 100 kΩ | 5 each | Bias and control | Values TBD | [Mouser search](https://www.mouser.be/c/?q=resistor%20assortment) |
+| 100 nF capacitors | 5 | Decoupling | Candidate | [Mouser search](https://www.mouser.be/c/?q=100nF%20capacitor) |
+| DIP-8 socket | 2 | Controller mounting | Candidate | [Mouser search](https://www.mouser.be/c/?q=DIP-8%20socket) |
 
-Quantities include prototype spares. Supplier, purchase link, unit price and actual purchase status are TBD for all new items.
+Quantities include prototype spares. Exact unit prices are TBD.
 
 ## Prototyping and assembly
 
-| Item | Quantity | Status |
-| --- | --- | --- |
-| Breadboard and jumper wires | 1 set | Check availability |
-| Perforated prototype board | 1 | Check availability |
-| Thin flexible wire | 1 set | Check availability |
-| Miniature connectors | 1 set | Check availability |
-| Heat-shrink tubing | 1 set | Check availability |
-| AVR ISP programmer (USBasp candidate) and adapter | 1 | Verify macOS and 3 V target compatibility |
+| Item | Quantity | Notes | Purchase links |
+| --- | --- | --- | --- |
+| Breadboard and jumper wires | 1 set | Generic item | [Amazon Belgium search](https://www.amazon.com.be/s?k=breadboard%20jumper%20wires) |
+| Perforated prototype board | 1 | Generic item | [Amazon Belgium search](https://www.amazon.com.be/s?k=perforated%20prototype%20PCB) |
+| Thin flexible wire | 1 set | Generic item | [Amazon Belgium search](https://www.amazon.com.be/s?k=28%20AWG%20flexible%20wire) |
+| Miniature connectors | 1 set | Generic item | [Amazon Belgium search](https://www.amazon.com.be/s?k=miniature%20JST%20connectors) |
+| Heat-shrink tubing | 1 set | Generic item | [Amazon Belgium search](https://www.amazon.com.be/s?k=heat%20shrink%20tubing) |
+| AVR ISP programmer (USBasp candidate) and adapter | 1 | Verify macOS and 3 V target compatibility | [Amazon Belgium search](https://www.amazon.com.be/s?k=USBasp%20AVR%20ISP%20programmer%203.3V) |
 
-## Tool inventory
+## Tools
 
-- [x] Digital multimeter
-- [x] Wire stripper
-- [x] Precision side cutters
-- [x] Precision craft knife
-- [ ] Temperature-controlled soldering iron with fine tip
-- [ ] Solder and flux
-- [ ] Desoldering braid
-- [ ] Tweezers
-- [ ] Helping hands with magnifier
-- [ ] Caliper
-- [ ] Mini rotary drill
-- [ ] Small drill bits
-- [ ] Hot glue gun
-
-Unchecked items require an inventory check before purchase.
+| Tool | Purchase links |
+| --- | --- |
+| Digital multimeter | [Amazon Belgium search](https://www.amazon.com.be/s?k=Digital%20multimeter) |
+| Wire stripper | [Amazon Belgium search](https://www.amazon.com.be/s?k=Wire%20stripper) |
+| Precision side cutters | [Amazon Belgium search](https://www.amazon.com.be/s?k=Precision%20side%20cutters) |
+| Precision craft knife | [Amazon Belgium search](https://www.amazon.com.be/s?k=Precision%20craft%20knife) |
+| Temperature-controlled soldering iron with fine tip | [Amazon Belgium search](https://www.amazon.com.be/s?k=Temperature-controlled%20soldering%20iron%20with%20fine%20tip) |
+| Solder and flux | [Amazon Belgium search](https://www.amazon.com.be/s?k=Solder%20and%20flux) |
+| Desoldering braid | [Amazon Belgium search](https://www.amazon.com.be/s?k=Desoldering%20braid) |
+| Tweezers | [Amazon Belgium search](https://www.amazon.com.be/s?k=Tweezers) |
+| Helping hands with magnifier | [Amazon Belgium search](https://www.amazon.com.be/s?k=Helping%20hands%20with%20magnifier) |
+| Caliper | [Amazon Belgium search](https://www.amazon.com.be/s?k=Caliper) |
+| Mini rotary drill | [Amazon Belgium search](https://www.amazon.com.be/s?k=Mini%20rotary%20drill) |
+| Small drill bits | [Amazon Belgium search](https://www.amazon.com.be/s?k=Small%20drill%20bits) |
+| Hot glue gun | [Amazon Belgium search](https://www.amazon.com.be/s?k=Hot%20glue%20gun) |
 
 ## Software tools
 
@@ -67,7 +67,7 @@ Unchecked items require an inventory check before purchase.
 | Assembly materials | EUR 5–10 |
 | Total excluding tools | EUR 43–75 |
 
-Committed and actual costs: not yet recorded. Estimates exclude any additional tools and unverified delivery costs.
+Estimates exclude any additional tools and unverified delivery costs.
 
 ## Validation before purchase
 
